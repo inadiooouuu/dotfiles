@@ -1,37 +1,55 @@
+// Zed custom settings (organized by scope)
+// Scopes: Appearance, Editor, Behavior, AI/Language, Integrations, Panels
 {
-  "redact_private_values": true,
+  "cli_default_open_behavior": "existing_window",
+  "redact_private_values": false,
 
   // Appearance
-  "icon_theme": "Catppuccin Mocha",
-  "theme": "Dracula",
+  "icon_theme": "Zed (Default)",
+  "theme": "Rosé Pine Dawn",
   "ui_font_size": 17,
   "buffer_font_size": 18,
-  "buffer_font_family": "Maple Mono NF",
+  "buffer_font_family": "JetBrainsMonoNL Nerd Font Mono",
+  "buffer_line_height": { "custom": 2.5 },
 
   // Editor behavior
   "base_keymap": "VSCode",
   "vim_mode": false,
   "vim": {},
-  "relative_line_numbers": true,
+  "relative_line_numbers": "enabled",
   "indent_guides": { "enabled": true, "coloring": "indent_aware" },
   "tabs": { "show_diagnostics": "errors" },
   "tab_bar": { "show": true },
-  "scrollbar": { "show": "never" },
+  "scrollbar": { "show": "auto" },
   "centered_layout": { "left_padding": 0.15, "right_padding": 0.15 },
 
   // Finder / UI sizing
   "file_finder": { "modal_max_width": "medium" },
 
   // AI / Assistant configuration
-  "features": { "edit_prediction_provider": "zed" },
   "agent": {
+    "dock": "left",
     "default_model": { "provider": "copilot_chat", "model": "gpt-4o" }
   },
   "language_models": { "ollama": { "api_url": "http://localhost:11434" } },
 
   // Language-specific hints & LSP
-  "inlay_hints": { "enabled": true },
   "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
+    },
     "tailwindcss-language-server": {
       "settings": {
         "classAttributes": ["class", "className", "ngClass", "styles"]
@@ -39,14 +57,6 @@
     }
   },
   "languages": {
-    "TypeScript": {
-      "inlay_hints": {
-        "enabled": true,
-        "show_parameter_hints": false,
-        "show_other_hints": true,
-        "show_type_hints": true
-      }
-    },
     "Python": {
       "format_on_save": "on",
       "formatter": { "language_server": { "name": "ruff" } },
@@ -56,8 +66,9 @@
 
   // Terminal / commit editor
   "terminal": {
-    "font_family": "Maple Mono NF",
-    "env": { "EDITOR": "zed --wait" }
+    "font_family": "JetBrainsMono Nerd Font Mono",
+    "env": { "EDITOR": "zed --wait" },
+    "line_height": { "custom": 2.2 }
   },
 
   // File types and exclusions
@@ -65,6 +76,28 @@
     "Dockerfile": ["Dockerfile", "Dockerfile.*"],
     "JSON": ["json", "jsonc", "*.code-snippets"]
   },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.svn",
+    "**/.hg",
+    "**/CVS",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.classpath",
+    "**/.settings",
+    "**/out",
+    "**/dist",
+    "**/.husky",
+    "**/.turbo",
+    "**/.vscode-test",
+    "**/.vscode",
+    "**/.next",
+    "**/.storybook",
+    "**/.tap",
+    "**/.nyc_output",
+    "**/report",
+    "**/node_modules"
+  ],
 
   // Telemetry
   "telemetry": { "diagnostics": false, "metrics": false },
@@ -72,9 +105,9 @@
   // Panels placement
   "project_panel": { "button": true, "dock": "right", "git_status": true },
   "outline_panel": { "dock": "right" },
-  "collaboration_panel": { "dock": "left" },
-  "notification_panel": { "dock": "left" },
+  "collaboration_panel": { "dock": "right" },
 
   // Git panel and other small integrations
-  "git_panel": { "dock": "right" }
+  "git_panel": { "tree_view": true,
+                 "dock": "right" }
 }
