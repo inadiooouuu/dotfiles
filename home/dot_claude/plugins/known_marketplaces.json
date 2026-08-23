@@ -1,0 +1,26 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/home/inadio/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-08-21T08:01:35.026Z"
+  },
+  "ponytail": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/dietrichgebert/ponytail.git"
+    },
+    "installLocation": "/home/inadio/.claude/plugins/marketplaces/ponytail",
+    "lastUpdated": "2026-08-09T11:25:56.996Z"
+  },
+  "caveman": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/juliusbrussee/caveman.git"
+    },
+    "installLocation": "/home/inadio/.claude/plugins/marketplaces/caveman",
+    "lastUpdated": "2026-08-09T11:26:48.335Z"
+  }
+}

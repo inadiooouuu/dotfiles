@@ -8,11 +8,12 @@ This repository is focused exclusively on the following development tools:
 
 | Tool | Configured Under |
 |------|-------------|
+| **Hyprland** | `~/.config/hypr` |
 | **Neovim** with [NvChad](https://nvchad.com/) | `~/.config/nvim` |
 | **Kitty** | `~/.config/kitty` |
 | **Zed** | `~/.config/zed` |
-| **Claude Code**| `~/.config/claude` |
-| **Antigravity CLI** | `~/.config/antigravity` |
+| **Claude Code** | `~/.claude` |
+| **Antigravity CLI** | `~/.antigravity` |
 | **Fontconfig** | `~/.config/fontconfig` |
 
 ## Prerequisites
@@ -48,12 +49,13 @@ chezmoi apply
 ```
 dotfiles/
 ├── home/                 # Chezmoi root (maps to ~/.config, ~/, etc.)
+│   ├── dot_antigravity/ # ~/.antigravity/ config
+│   ├── dot_claude/      # ~/.claude/ settings & instructions
 │   ├── dot_config/      # ~/.config/ contents
+│   │   ├── hypr/        # Hyprland configs, user overrides & scripts
 │   │   ├── nvim/        # Neovim (NvChad)
 │   │   ├── kitty/       # Kitty
 │   │   ├── zed/         # Zed Editor
-│   │   ├── claude/      # Claude Code CLI
-│   │   ├── antigravity/ # Antigravity CLI
 │   │   └── fontconfig/  # Fontconfig (JetBrains Mono)
 │   ├── dot_zsh/         # ~/.zsh/ contents
 │   └── dot_zshenv       # ~/.zshenv

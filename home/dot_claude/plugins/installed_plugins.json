@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "plugins": {
+    "ponytail@ponytail": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/ponytail/ponytail/4.9.0",
+        "version": "4.9.0",
+        "installedAt": "2026-08-09T11:26:10.256Z",
+        "lastUpdated": "2026-08-09T11:26:10.256Z",
+        "gitCommitSha": "2ed6c52c9d7e5e56942508591085fd45dea277d3"
+      }
+    ],
+    "caveman@caveman": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/caveman/caveman/11ddc0c9813c",
+        "version": "11ddc0c9813c",
+        "installedAt": "2026-08-09T11:26:54.080Z",
+        "lastUpdated": "2026-08-09T11:26:54.080Z",
+        "gitCommitSha": "11ddc0c9813c8f75365cd5be2f753df08712f154"
+      }
+    ],
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/superpowers/6.3.0",
+        "version": "6.3.0",
+        "installedAt": "2026-08-09T11:27:34.694Z",
+        "lastUpdated": "2026-08-13T02:16:53.307Z",
+        "gitCommitSha": "44c9b2d6e889982ac18c27d05a19fefe335194e1"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown",
+        "version": "unknown",
+        "installedAt": "2026-08-09T11:28:18.692Z",
+        "lastUpdated": "2026-08-21T08:01:35.062Z"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/context7/unknown",
+        "version": "unknown",
+        "installedAt": "2026-08-09T11:28:30.219Z",
+        "lastUpdated": "2026-08-21T08:01:35.063Z"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/playwright/unknown",
+        "version": "unknown",
+        "installedAt": "2026-08-09T11:28:39.852Z",
+        "lastUpdated": "2026-08-21T08:01:35.063Z"
+      }
+    ],
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/typescript-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-08-09T11:28:59.482Z",
+        "lastUpdated": "2026-08-09T11:28:59.482Z"
+      }
+    ]
+  }
+}
