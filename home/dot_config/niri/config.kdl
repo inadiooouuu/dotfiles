@@ -248,6 +248,9 @@ recent-windows {
 binds {
     Mod+Ctrl+1        { set-column-width "50%"; }   // half width
     Mod+Shift+Ctrl+1  { set-window-height "50%"; }  // half height -> quarter
+    Ctrl+B repeat=false hotkey-overlay-title="Toggle Bar" {
+        spawn "dms" "ipc" "call" "bar" "toggle" "index" "0";
+    }
 }
 
 // Include dms files
