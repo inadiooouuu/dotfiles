@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "configurations": [
+    {
+      "id": "auto_23b970fb",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@165.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": true,
+          "disabled": false,
+          "niri": {
+            "vrrOnDemand": true
+          }
+        }
+      }
+    },
+    {
+      "id": "auto_800d7276",
+      "name": "",
+      "outputs": {
+        "BOE NE153WUM-NY1 0x0000006C": {
+          "mode": "1920x1200@165.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "niri": {}
+        },
+        "Dell Inc. DELL SE2419H CHF4CX2": {
+          "mode": "1920x1080@60.000",
+          "position": {
+            "x": 1920,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "niri": {}
+        }
+      }
+    },
+    {
+      "id": "auto_5af6115",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@165.000",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "niri": {}
+        }
+      }
+    }
+  ]
+}

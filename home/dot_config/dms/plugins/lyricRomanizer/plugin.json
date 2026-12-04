@@ -1,0 +1,16 @@
+{
+  "id": "lyricRomanizer",
+  "name": "romanizer",
+  "description": "LRCLIB lyrics with romanized spelling for Japanese, Korean, Chinese, Cyrillic, Arabic and Thai",
+  "version": "1.0.0",
+  "author": "inadio",
+  "type": "lyrics",
+  "requires_dms": ">=2.0.0",
+  "capabilities": ["lyrics-provider"],
+  "lyrics": {
+    "command": "./fetch.py",
+    "name": "romanizer",
+    "url": "https://lrclib.net",
+    "wordSync": true
+  }
+}

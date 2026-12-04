@@ -32,9 +32,13 @@ export PATH="$HOME/.config/composer/vendor/bin:$HOME/.composer/vendor/bin:$PATH"
 # Python (User binaries e.g. pip, uv, poetry)
 export PATH="$HOME/.local/bin:$PATH"
 
+# Flutter
+export PATH="$HOME/flutter/bin:$PATH"
+
 # Rust (Cargo)
 if [ -f "$HOME/.cargo/env" ]; then
   source "$HOME/.cargo/env"
 else
   export PATH="$HOME/.cargo/bin:$PATH"
 fi
+. "$HOME/.cargo/env"

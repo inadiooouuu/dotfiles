@@ -1,6 +1,9 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
+# Disable system keychain (it blocks terminal startup with stale locks)
+export KEYCHAIN_DONE=1
+
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
@@ -70,7 +73,11 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+plugins=(git dnf zsh-autosuggestions zsh-syntax-highlighting)
+
+# Oh My Zsh optimizations
+DISABLE_UNTRACKED_FILES_DIRTY="true"
+zstyle ':omz:update' mode disabled
 
 source $ZSH/oh-my-zsh.sh
 
@@ -110,3 +117,81 @@ if [ -d "$ZDOTDIR" ]; then
     [ -f "$config_file" ] && source "$config_file"
   done
 fi
+
+# pnpm
+export PNPM_HOME="/home/inadio/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+
+# bun - lazy load completions
+bun() {
+  unset -f bun 2>/dev/null
+  [ -s "/home/inadio/.bun/_bun" ] && source "/home/inadio/.bun/_bun"
+  bun "$@"
+}
+
+# opencode
+export PATH=/home/inadio/.opencode/bin:$PATH
+
+# Flutter
+export PATH="$HOME/flutter/bin:$PATH"
+
+# FZF - lazy load key bindings (Ctrl+R for fuzzy history)
+_fzf_init() {
+  unset -f _fzf_init 2>/dev/null
+  source <(fzf --zsh 2>/dev/null)
+}
+fzf() { _fzf_init; fzf "$@"; }
+
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+setopt appendhistory
+
+# Set-up icons for files/directories in terminal using lsd
+alias ls='lsd'
+alias l='ls -l'
+alias la='ls -a'
+alias lla='ls -la'
+alias lt='ls --tree'
+
+# SSH Agent & Key Management
+[ -f "$HOME/.ssh/ssh-agent.sh" ] && source "$HOME/.ssh/ssh-agent.sh"
+
+# Fix Chrome profile lock and launch
+alias chrome-fix='rm -f ~/.config/google-chrome/Singleton* ~/.config/google-chrome/Default/Singleton* && google-chrome'
+
+export XCURSOR_THEME=Bibata-Modern-Ice
+export XCURSOR_SIZE=24
+export HYPRCURSOR_THEME=Bibata-Modern-Ice
+export HYPRCURSOR_SIZE=24
+
+export NVM_DIR="$HOME/.nvm"
+
+# Lazy-load NVM for faster shell startup
+load_nvm() {
+  unset -f nvm node npm npx yarn pnpm corepack 2>/dev/null
+  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+  [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+}
+
+nvm()   { load_nvm; nvm "$@"; }
+node()  { load_nvm; node "$@"; }
+npm()   { load_nvm; npm "$@"; }
+npx()   { load_nvm; npx "$@"; }
+yarn()  { load_nvm; yarn "$@"; }
+pnpm()  { load_nvm; pnpm "$@"; }
+corepack() { load_nvm; corepack "$@"; }
+# Homebrew - cached shellenv
+BREW_CACHE="$HOME/.cache/brew_shellenv.zsh"
+if [ -f "$BREW_CACHE" ] && [ "$(( $(date +%s) - $(stat -c %Y "$BREW_CACHE") ))" -lt 86400 ]; then
+  source "$BREW_CACHE"
+else
+  mkdir -p "$(dirname "$BREW_CACHE")"
+  eval "$(/home/inadio/.homebrew/bin/brew shellenv)" > "$BREW_CACHE"
+fi
+
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"

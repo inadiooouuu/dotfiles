@@ -1,0 +1,8 @@
+#if [ -z "${DISPLAY}" ] && [ "${XDG_VTNR}" -eq 1 ]; then
+#       Hyprland 
+#fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/inadio/.local/bin:$PATH"
+eval "$(/home/inadio/.homebrew/bin/brew shellenv)"

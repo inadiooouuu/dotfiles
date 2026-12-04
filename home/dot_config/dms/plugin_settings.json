@@ -1,0 +1,14 @@
+{
+  "bongoCat": {
+    "enabled": true,
+    "catSkin": "classic",
+    "soundEnabled": false,
+    "showMetrics": false
+  },
+  "quickCapture": {
+    "enabled": true
+  },
+  "lyricRomanizer": {
+    "enabled": true
+  }
+}
