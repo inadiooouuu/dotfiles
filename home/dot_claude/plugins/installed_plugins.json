@@ -24,38 +24,41 @@
     "superpowers@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/superpowers/6.3.0",
-        "version": "6.3.0",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2",
+        "version": "7.0.2",
         "installedAt": "2026-08-09T11:27:34.694Z",
-        "lastUpdated": "2026-08-13T02:16:53.307Z",
-        "gitCommitSha": "44c9b2d6e889982ac18c27d05a19fefe335194e1"
+        "lastUpdated": "2026-11-13T01:30:25.926Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7"
       }
     ],
     "frontend-design@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown",
-        "version": "unknown",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/frontend-design/1.1.1",
+        "version": "1.1.1",
         "installedAt": "2026-08-09T11:28:18.692Z",
-        "lastUpdated": "2026-08-21T08:01:35.062Z"
+        "lastUpdated": "2026-10-28T01:32:12.025Z",
+        "gitCommitSha": "f8c5e7a1dcb71b10cb74586224b5401f3de5db28"
       }
     ],
     "context7@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/context7/unknown",
-        "version": "unknown",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/context7/e599fbcef8b3",
+        "version": "e599fbcef8b3",
         "installedAt": "2026-08-09T11:28:30.219Z",
-        "lastUpdated": "2026-08-21T08:01:35.063Z"
+        "lastUpdated": "2026-12-03T01:17:01.801Z",
+        "gitCommitSha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     ],
     "playwright@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/playwright/unknown",
-        "version": "unknown",
+        "installPath": "/home/inadio/.claude/plugins/cache/claude-plugins-official/playwright/e599fbcef8b3",
+        "version": "e599fbcef8b3",
         "installedAt": "2026-08-09T11:28:39.852Z",
-        "lastUpdated": "2026-08-21T08:01:35.063Z"
+        "lastUpdated": "2026-12-03T01:17:01.801Z",
+        "gitCommitSha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
       }
     ],
     "typescript-lsp@claude-plugins-official": [
@@ -65,6 +68,36 @@
         "version": "1.0.0",
         "installedAt": "2026-08-09T11:28:59.482Z",
         "lastUpdated": "2026-08-09T11:28:59.482Z"
+      }
+    ],
+    "impeccable@impeccable": [
+      {
+        "scope": "local",
+        "projectPath": "/home/inadio/works/dwifi_admin_lite_fe",
+        "installPath": "/home/inadio/.claude/plugins/cache/impeccable/impeccable/4.3.1",
+        "version": "4.3.1",
+        "installedAt": "2026-09-10T04:41:07.831Z",
+        "lastUpdated": "2026-09-10T04:41:07.831Z",
+        "gitCommitSha": "67d018fe052853c104a96d441ce175dd5ec4c39d"
+      }
+    ],
+    "pstack@cursor-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/cursor-plugins/pstack/0.15.43",
+        "version": "0.15.43",
+        "installedAt": "2026-11-17T02:41:32.474Z",
+        "lastUpdated": "2026-11-17T02:41:32.474Z",
+        "gitCommitSha": "3fa33bb0f927bea2ccacd48a3cfda95145fb6bae"
+      }
+    ],
+    "figcraft@my-tools": [
+      {
+        "scope": "user",
+        "installPath": "/home/inadio/.claude/plugins/cache/my-tools/figcraft/0.2.0",
+        "version": "0.2.0",
+        "installedAt": "2026-11-17T03:27:40.763Z",
+        "lastUpdated": "2026-11-17T03:29:08.644Z"
       }
     ]
   }
