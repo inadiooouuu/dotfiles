@@ -1,0 +1,12 @@
+--- a/Common/LayoutResolver.js
++++ b/Common/LayoutResolver.js
+@@ -35,6 +35,9 @@
+     if ((config?.hideOnLastDisplay ?? false) && screens.length === 1)
+         return false;
+     const preferences = config?.screenPreferences || ["all"];
++    // "!<name>" excludes a screen from "all" when another screen is also connected.
++    if (screens.length > 1 && preferences.includes("!" + screen?.name))
++        return false;
+     return preferences.includes("all") || screenMatches(screen, preferences, screens, displayNameMode) || ((config?.showOnLastDisplay ?? false) && screens.length === 1);
+ }
+ 

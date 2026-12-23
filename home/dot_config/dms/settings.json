@@ -12,7 +12,8 @@
       "enabled": true,
       "position": 0,
       "screenPreferences": [
-        "all"
+        "all",
+        "!eDP-1"
       ],
       "showOnLastDisplay": true,
       "leftWidgets": [

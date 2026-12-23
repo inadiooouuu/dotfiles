@@ -1,0 +1,26 @@
+#!/bin/sh
+# Rebuild the DMS shell copy from the installed package and apply local patches.
+# Run before dms starts (see dms.service.d/shell-dir.conf).
+set -eu
+SRC=/usr/share/quickshell/dms
+DST="$HOME/.local/share/dms-shell"
+PATCHES="$HOME/.local/share/dms-patches"
+
+rm -rf "$DST"
+mkdir -p "$DST"
+cp -r "$SRC"/. "$DST"/
+rm -f "$DST/Common/LayoutResolver.js.orig" "$DST"/Common/*.rej
+
+cd "$DST"
+for p in "$PATCHES"/*.patch; do
+    [ -e "$p" ] || continue
+    # The package may already carry the patch (installed by hand earlier): skip it then.
+    if patch -p1 -R --dry-run --silent < "$p" >/dev/null 2>&1; then
+        echo "already in package: $(basename "$p")"
+    elif patch -p1 --forward --silent < "$p"; then
+        echo "applied $(basename "$p")"
+    else
+        echo "FAILED to apply $(basename "$p") (package changed?)" >&2
+        exit 1
+    fi
+done
